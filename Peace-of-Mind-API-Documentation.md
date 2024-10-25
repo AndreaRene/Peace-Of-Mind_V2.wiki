@@ -17,11 +17,11 @@ Below are the main features of the Peace of Mind app, explained in a simple way:
 
     - Sign Up: Create an account to start posting and interacting. 
         - Endpoint: /api/users/signup 
-        - How It Works: Fill in your details (like name and email) to create an account. 
+        - How It Works: Fill in your details (username and password) to create an account. 
 
     - Log In: Access your account with your credentials. 
         - Endpoint: /api/users/login 
-        - How It Works: Enter your email and password to log in. 
+        - How It Works: Enter your username and password to log in. 
 
 2. **Feelings Posts** 
 
