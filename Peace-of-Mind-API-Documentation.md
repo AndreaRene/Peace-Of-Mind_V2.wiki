@@ -1,5 +1,3 @@
-# Peace of Mind API Documentation 
-
 ## Overview 
 
 Peace of Mind is a web application designed to help users express their feelings and support one another through a safe and anonymous platform. Users can share their thoughts, provide comfort, and connect with others, all while maintaining their privacy. The app’s intuitive design ensures that everyone can engage and benefit from its features on any internet-connected device. 
